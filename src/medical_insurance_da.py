@@ -116,7 +116,7 @@ x_train, x_test, y_train, y_test = train_test_split(x_data, y_data, test_size = 
 RidgeModel = Ridge(alpha = 0.1)
 RidgeModel.fit(x_train, y_train)
 yhat_ridge = RidgeModel.predict(x_test)
-r2_score_ridge = r2_score(y_test, yhat_ridge)
+r2_score_ridge = r2_score(x_test, y_test)
 print("R^2 score of Ridge Regression model :", r2_score_ridge)
 print()
 
